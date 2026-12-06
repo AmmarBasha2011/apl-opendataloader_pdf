@@ -1,0 +1,20 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "وبينداتالودير_بدف_بايتات_ينبوت_كونفيرت_بايتات",
+   "path": "opendataloader_pdf.bytes_input.convert_bytes"
+  }
+ ],
+ "words_after": 20,
+ "funcs": 15,
+ "consts": 5,
+ "import_modules": [
+  "opendataloader_pdf",
+  "opendataloader_pdf.cli_options_generated",
+  "opendataloader_pdf.convert_generated",
+  "opendataloader_pdf.hybrid_launcher",
+  "opendataloader_pdf.hybrid_server",
+  "opendataloader_pdf.runner",
+  "opendataloader_pdf.wrapper"
+ ]
+}
