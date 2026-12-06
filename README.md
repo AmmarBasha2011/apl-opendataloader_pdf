@@ -24,11 +24,10 @@ pip install opendataloader-pdf
 
 ## الكلمات اللي بتضيفها
 
-**21 عنصراً عربياً** (الدوال: 16، الثوابت: 5).
+**20 عنصراً عربياً** (الدوال: 15، الثوابت: 5).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `وبينداتالودير_بدف_بايتات_ينبوت_كونفيرت_بايتات` | `opendataloader_pdf.bytes_input.convert_bytes` | دالة |
 | `وبينداتالودير_بدف_رونير_شغّل_جار` | `opendataloader_pdf.runner.run_jar` | دالة |
 | `وبينداتالودير_بدف_غلاف_شغّل` | `opendataloader_pdf.wrapper.run` | دالة |
 | `وبينداتالودير_بدف_غلاف_مين` | `opendataloader_pdf.wrapper.main` | دالة |
