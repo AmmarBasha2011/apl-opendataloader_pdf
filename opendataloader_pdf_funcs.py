@@ -9,7 +9,6 @@ Python كامل. كل عنصر يشير إلى كائن Python حقيقي في �
 import re
 
 OPENDATALOADER_PDF_FUNCS = {
-    "وبينداتالودير_بدف_بايتات_ينبوت_كونفيرت_بايتات": "opendataloader_pdf.bytes_input.convert_bytes",
     "وبينداتالودير_بدف_رونير_شغّل_جار": "opendataloader_pdf.runner.run_jar",
     "وبينداتالودير_بدف_غلاف_شغّل": "opendataloader_pdf.wrapper.run",
     "وبينداتالودير_بدف_غلاف_مين": "opendataloader_pdf.wrapper.main",
@@ -35,7 +34,7 @@ OPENDATALOADER_PDF_CONSTS = {
     "وبينداتالودير_بدف_هيبريد_سيرفير_وبلود_CHUNK_SIZE": "opendataloader_pdf.hybrid_server.UPLOAD_CHUNK_SIZE",
 }
 
-IMPORT_MODULES = ['opendataloader_pdf', 'opendataloader_pdf.bytes_input', 'opendataloader_pdf.cli_options_generated', 'opendataloader_pdf.convert_generated', 'opendataloader_pdf.hybrid_launcher', 'opendataloader_pdf.hybrid_server', 'opendataloader_pdf.runner', 'opendataloader_pdf.wrapper']
+IMPORT_MODULES = ["opendataloader_pdf", "opendataloader_pdf.cli_options_generated", "opendataloader_pdf.convert_generated", "opendataloader_pdf.hybrid_launcher", "opendataloader_pdf.hybrid_server", "opendataloader_pdf.runner", "opendataloader_pdf.wrapper"]
 IMPORT_CHECK = r"(?<![\w.])(?:opendataloader_pdf)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
