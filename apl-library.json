@@ -1,20 +1,20 @@
 {
-  "name": "opendataloader_pdf",
-  "package": "opendataloader-pdf",
-  "version": "1.0.0",
-  "title": "مكتبة opendataloader_pdf — مكتبة opendataloader_pdf للغة APL للغة APL",
-  "description": "مكتبة opendataloader_pdf للغة APL. كلمات عربية للغة APL تلف حزمة opendataloader_pdf.",
-  "entry": "opendataloader_pdf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "opendataloader-pdf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "opendataloader_pdf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-opendataloader_pdf"
+ "name": "opendataloader_pdf",
+ "package": "opendataloader-pdf",
+ "version": "1.0.0",
+ "title": "مكتبة opendataloader_pdf للغة APL",
+ "description": "مكتبة opendataloader_pdf للغة APL. كلمات عربية للغة APL تلف حزمة opendataloader_pdf.",
+ "entry": "opendataloader_pdf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "opendataloader-pdf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "opendataloader_pdf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-opendataloader_pdf"
 }
