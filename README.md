@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة opendataloader_pdf للغة APL
 
 مكتبة opendataloader_pdf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `opendataloader_pdf`.
